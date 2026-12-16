@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Qaialla Pereira · Drª Branding · Marketing, IA e código">
+  <img src="assets/header.svg?v=2" width="100%" alt="Qaialla Pereira · Drª Branding · Marketing, IA e código">
 </p>
 
 <p align="center">
