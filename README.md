@@ -1,58 +1,63 @@
-## Faaaala dev, Qaialla Aqui!
+<h1 align="center">Olá, eu sou a Qaialla Pereira 👩‍💻</h1>
 
-<div>
-  
-  <img  height="180em" src="https://github-readme-stats.vercel.app/api?username=Qaialla&show_icons=true&theme=great-gatsby&include_all_commits=true&count_private=true"/>
-  <img align="right" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuigiGF&layout=compact&langs_count=16&theme=great-gatsby"/>
-</div>
-<br>
+<p align="center">
+  <b>Desenvolvedora Full-stack em formação</b> · Estudante de TI · Sistemas que resolvem problemas reais de negócio
+</p>
 
-<div  align="center"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="250" alt="coding-time" src="code.gif">
-    <h1 align="center">Melhores Tecnologias <3</h1>
-    <img align="center" height="30" width="40" alt="js-icon"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" height="30" width="40" alt="react-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" height="30" width="40" alt="html-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" height="30" width="40" alt="css-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" height="30" width="40" alt="c-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-    <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-    <img align="center" height="30" width="40" alt="nodejs-icon" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/cpp.svg">
-   </div>
-    
-  
-  <h1 align="center">Redes Sociais</h1>
-    <a href = "mailto: work.luigi.fonseca@gmail.com">
-      <img width="30" src="gmail.svg">
-    </a>
-    <a href = "https://www.linkedin.com/in/luigi-gottardello-fonseca-44651a205/">
-      <img width="25" src="linkedin.svg">
-    </a>
-    <a href = "https://www.youtube.com/channel/UCd5Ivcm28R1C3fCQKbOx2cg">
-      <img width="35" src="youtube.svg">
-    </a>
-    <a href = "https://www.instagram.com/devparadev/">
-      <img width="25" src="instagram.png">
-    </a>
-</div>
-  
-![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
-<div align="center">  
-  <h1 align="center">Redes Sociais</h1>
-  
-  <a href="mailto:seuemail@gmail.com">
-    <img width="30" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" alt="Gmail"/>
-  </a>
-  
-  <a href="https://www.linkedin.com/in/seulinkedin/">
-    <img width="30" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn"/>
-  </a>
-  
-  <a href="https://www.youtube.com/seucanal">
-    <img width="30" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube"/>
-  </a>
-  
-  <a href="https://www.instagram.com/seuinstagram">
-    <img width="30" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram"/>
-  </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/qaialla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Canela%2C%20RS-0e0e0e?style=for-the-badge&logo=googlemaps&logoColor=c9a45c" alt="Canela, RS">
+  <img src="https://img.shields.io/badge/aberta%20a%20vagas%20de%20TI-c9a45c?style=for-the-badge" alt="Aberta a vagas">
+</p>
+
+---
+
+```js
+const qaialla = {
+  foco: ["Front-end", "Back-end", "Banco de dados"],
+  construindo: ["CRM imobiliário multi-tenant", "CRM para agência de branding"],
+  diferencial: "11+ anos em gestão comercial: entendo o negócio antes de escrever o código",
+  estudando: "Tecnologia da Informação",
+};
+```
+
+## 🎨 Front-end
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+</p>
+
+## ⚙️ Back-end e dados
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/API%20REST-0e0e0e?style=for-the-badge&logo=fastapi&logoColor=c9a45c">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
+
+## 🚀 Projetos em destaque
+
+### [CRM Drª Branding](https://github.com/qaialla/crm-dra-branding) · Full-stack
+Funil Kanban de clientes para estúdio de branding, com API REST em Node.js, validação no servidor, indicadores de faturamento e testes automatizados. Zero dependências.
+
+`Node.js` `API REST` `JavaScript` `HTML/CSS` `node:test`
+
+### [QP Imob](https://github.com/qaialla/real-estate-navigator) · Back-end e banco de dados
+CRM imobiliário multi-tenant: 22 tabelas no PostgreSQL, isolamento de dados por imobiliária com Row Level Security, 7 perfis de acesso, auditoria LGPD e pagamentos via Stripe.
+
+`TypeScript` `React` `PostgreSQL` `Supabase` `RLS` `Stripe`
+
+## 📊 Estatísticas
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=qaialla&show_icons=true&count_private=true&hide_border=true&bg_color=0e0e0e&title_color=c9a45c&icon_color=c9a45c&text_color=f2eee6">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qaialla&layout=compact&hide_border=true&bg_color=0e0e0e&title_color=c9a45c&text_color=f2eee6">
+</p>
