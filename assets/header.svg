@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Qaialla Pereira · Drª Branding · Marketing, IA e código">
+  <defs>
+    <linearGradient id="ouro" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8a6d33"/>
+      <stop offset=".45" stop-color="#c9a45c"/>
+      <stop offset=".5" stop-color="#fff3d1"/>
+      <stop offset=".55" stop-color="#c9a45c"/>
+      <stop offset="1" stop-color="#8a6d33"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141210"/>
+      <stop offset="1" stop-color="#0b0b0b"/>
+    </linearGradient>
+    <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#c9a45c" stroke-opacity=".06"/>
+    </pattern>
+    <clipPath id="borda"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .nome { font: 400 78px Georgia, 'Times New Roman', serif; letter-spacing: 2px; }
+    .marca { font: 600 15px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 9px; fill: #c9a45c; }
+    .cod { font: 500 21px 'Cascadia Code', Consolas, 'Courier New', monospace; fill: #f2eee6; }
+    .chave { fill: #c9a45c; }
+    .frase { opacity: 0; animation: frase 16s infinite; }
+    .f2 { animation-delay: 4s; } .f3 { animation-delay: 8s; } .f4 { animation-delay: 12s; }
+    @keyframes frase { 0%, 24% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    .mascara { animation: digita 4s steps(28) infinite; }
+    @keyframes digita { 0% { width: 0; } 45%, 85% { width: 356px; } 100% { width: 0; } }
+    .cursor { animation: anda 4s steps(28) infinite; }
+    @keyframes anda { 0% { transform: translateX(0); } 45%, 85% { transform: translateX(356px); } 100% { transform: translateX(0); } }
+        .surge { animation: surge 1.6s ease-out both; }
+    .s2 { animation-delay: .5s; } .s3 { animation-delay: 1s; }
+    @keyframes surge { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .ponto { fill: #c9a45c; animation: sobe 7s linear infinite; }
+    @keyframes sobe { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .7; } 100% { transform: translateY(-340px); opacity: 0; } }
+    .linha { stroke: #c9a45c; stroke-width: 2; stroke-dasharray: 240; animation: risca 3s ease-out both 1s; }
+    @keyframes risca { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .frase.f1 { opacity: 1; } .mascara { width: 356px; } .cursor { transform: translateX(356px); } }
+  </style>
+
+  <g clip-path="url(#borda)">
+    <rect width="1200" height="340" fill="url(#fundo)"/>
+    <rect width="1200" height="340" fill="url(#grade)"/>
+    <!-- partículas douradas subindo -->
+    <g>
+      <circle class="ponto" cx="90" cy="350" r="2" style="animation-delay:0s"/>
+      <circle class="ponto" cx="240" cy="350" r="1.5" style="animation-delay:2.2s"/>
+      <circle class="ponto" cx="380" cy="350" r="2.5" style="animation-delay:4.1s"/>
+      <circle class="ponto" cx="520" cy="350" r="1.5" style="animation-delay:1.3s"/>
+      <circle class="ponto" cx="690" cy="350" r="2" style="animation-delay:5.2s"/>
+      <circle class="ponto" cx="830" cy="350" r="1.5" style="animation-delay:3s"/>
+      <circle class="ponto" cx="960" cy="350" r="2.5" style="animation-delay:.7s"/>
+      <circle class="ponto" cx="1110" cy="350" r="2" style="animation-delay:3.8s"/>
+    </g>
+
+    <text class="nome surge" x="600" y="142" text-anchor="middle" fill="url(#ouro)">Qaialla Pereira</text>
+    <line class="linha" x1="480" y1="172" x2="720" y2="172"/>
+    <text class="marca surge s2" x="600" y="204" text-anchor="middle">DRª BRANDING</text>
+
+    <!-- terminal: digita e troca de frase -->
+    <g class="surge s3">
+      <rect x="300" y="238" width="600" height="56" rx="10" fill="#0e0e0e" stroke="#2c2a26"/>
+      <circle cx="322" cy="256" r="4" fill="#e06c5c"/><circle cx="336" cy="256" r="4" fill="#e5c07b"/><circle cx="350" cy="256" r="4" fill="#98c379"/>
+      <clipPath id="tela"><rect class="mascara" x="322" y="262" width="560" height="30"/></clipPath>
+      <g clip-path="url(#tela)">
+        <text class="cod frase f1" x="324" y="284"><tspan class="chave">&gt;</tspan> marketing + IA = resultado</text>
+        <text class="cod frase f2" x="324" y="284"><tspan class="chave">&gt;</tspan> crio CRMs e sistemas web</text>
+        <text class="cod frase f3" x="324" y="284"><tspan class="chave">&gt;</tspan> agentes de IA que executam</text>
+        <text class="cod frase f4" x="324" y="284"><tspan class="chave">&gt;</tspan> front-end + back-end</text>
+      </g>
+      <rect class="cursor" x="326" y="266" width="10" height="22" fill="#c9a45c"/>
+    </g>
+  </g>
+</svg>

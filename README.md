@@ -1,4 +1,6 @@
-<h1 align="center">Qaialla Pereira</h1>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Qaialla Pereira · Drª Branding · Marketing, IA e código">
+</p>
 
 <p align="center">
   <b>Especialista em Marketing &amp; Inteligência Artificial</b><br>
