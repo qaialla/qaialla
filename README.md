@@ -15,7 +15,7 @@
 ```js
 const qaialla = {
   foco: ["Front-end", "Back-end", "Banco de dados"],
-  construindo: ["CRM imobiliário multi-tenant", "CRM para agência de branding"],
+  construindo: ["CRM imobiliário multi-tenant", "CRM para agência", "sistema multiagente de IA"],
   diferencial: "11+ anos em gestão comercial: entendo o negócio antes de escrever o código",
   estudando: "Tecnologia da Informação",
 };
@@ -54,6 +54,11 @@ Funil Kanban de clientes para estúdio de branding, com API REST em Node.js, val
 CRM imobiliário multi-tenant: 22 tabelas no PostgreSQL, isolamento de dados por imobiliária com Row Level Security, 7 perfis de acesso, auditoria LGPD e pagamentos via Stripe.
 
 `TypeScript` `React` `PostgreSQL` `Supabase` `RLS` `Stripe`
+
+### [Agentes de IA · Drª Branding](https://github.com/qaialla/agentes-dra-branding) · Sistema multiagente
+33 agentes especializados para Claude Code (estratégia, design, vídeo, sites, vendas), orquestrados com revisão de qualidade em 3 etapas e aprovação humana antes de qualquer ação.
+
+`Claude Code` `IA` `Orquestração de agentes` `Prompt engineering`
 
 ## 📊 Estatísticas
 
