@@ -17,8 +17,9 @@
 const qaialla = {
   especialidade: "Marketing + IA aplicada a negócios",
   construo: ["CRMs", "sistemas web", "sites", "agentes de IA", "automações"],
-  stack: { frontEnd: ["React", "TypeScript", "HTML/CSS"], backEnd: ["Node.js", "PostgreSQL", "Supabase"] },
-  diferencial: "11+ anos em vendas e marca: entendo o negócio antes de escrever o código",
+  frontEnd: ["React", "TypeScript", "HTML/CSS"],
+  backEnd: ["Node.js", "PostgreSQL", "Supabase"],
+  diferencial: "11+ anos em vendas e marca",
   formacao: "Publicidade · estudante de Tecnologia da Informação",
 };
 ```
