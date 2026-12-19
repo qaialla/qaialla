@@ -109,9 +109,6 @@ Full Stack Developer in training with 11+ years in sales leadership and branding
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=qaialla&hide_border=true&background=0e0e0e&ring=c9a45c&fire=c9a45c&currStreakLabel=c9a45c&sideLabels=f2eee6&currStreakNum=f2eee6&sideNums=f2eee6&dates=a8a39a&stroke=333333" alt="Sequência de contribuições">
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=qaialla&bg_color=0e0e0e&color=f2eee6&line=c9a45c&point=f2eee6&area=true&area_color=c9a45c&hide_border=true" alt="Gráfico de atividade">
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0e0e,100:c9a45c&height=110&section=footer" width="100%" alt="">
